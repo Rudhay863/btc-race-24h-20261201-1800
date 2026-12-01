@@ -1,10 +1,10 @@
 [![btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
-[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
-[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/Rudhay863/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/Rudhay863/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
 
 # Breakout Rider — a cbBTC trading bot
 
-A long-only BTC trading bot for make.fun's "Race a BTC trading bot live for 24 hours" bounty ($100 in USDC). It trades Coinbase Wrapped BTC (cbBTC) against USDC on 1-minute bars: it buys 100% on the first bar, rides the trend behind a 1.2% trailing stop, and only re-enters on a new 120-bar high, so it stays invested through the chop and steps aside when the trend genuinely breaks.
+A long-only BTC trading bot for make.fun's "Race a BTC trading bot live for 24 hours" bounty ($100 in USDC). It trades Coinbase Wrapped BTC (cbBTC) against USDC on 1-minute bars: it buys 100% on the first bar, rides the trend behind a 1.0% trailing stop, and only re-enters on a new 120-bar high, so it stays invested through the chop and steps aside when the trend genuinely breaks.
 
 ## Run
 
